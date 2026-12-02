@@ -1,4 +1,7 @@
 # oamd
+[![ci](https://github.com/truehdd/oamd/workflows/CI/badge.svg)](https://github.com/truehdd/oamd/actions/workflows/ci.yml)
+[![crates](https://img.shields.io/crates/v/oamd)](https://crates.io/crates/oamd)
+[![downloads](https://img.shields.io/crates/d/oamd)](https://crates.io/crates/oamd)
 
 Parser for Dolby Object Audio Metadata, the payload that says where the objects of an immersive
 mix sit and how the bed folds down.
